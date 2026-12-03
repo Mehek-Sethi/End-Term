@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamGuard | Candidate Dashboard</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/candidate.css">
+</head>
+<body>
+
+<div class="candidate-layout">
+
+    <aside class="candidate-sidebar">
+        <div class="brand">
+            <div class="brand-icon">E</div>
+            <h2>ExamGuard</h2>
+        </div>
+
+        <p class="menu-heading">CANDIDATE MENU</p>
+
+        <a href="#dashboard" class="candidate-menu active" data-view="dashboard">Dashboard</a>
+        <a href="#examinations" class="candidate-menu" data-view="examinations">My Examinations</a>
+        <a href="#results" class="candidate-menu" data-view="results">Results</a>
+
+        <div class="candidate-logout">
+            <a href="../index.html" class="candidate-menu">Logout</a>
+        </div>
+    </aside>
+
+    <main class="candidate-main">
+
+        <header class="candidate-topbar">
+            <div>
+                <h1 id="pageTitle">My Dashboard</h1>
+                <p id="pageSubtitle">Welcome back! Check your upcoming examinations.</p>
+            </div>
+
+            <div class="candidate-profile">
+                <div class="profile-icon">M</div>
+                <div>
+                    <strong>Candidate</strong>
+                    <small>Student Account</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD VIEW -->
+        <section class="candidate-view" id="dashboardView">
+
+            <section class="candidate-stats">
+                <div class="candidate-stat-card">
+                    <p>Total Exams</p>
+                    <h2>06</h2>
+                    <span>Assigned examinations</span>
+                </div>
+
+                <div class="candidate-stat-card">
+                    <p>Upcoming Exams</p>
+                    <h2 id="upcomingCount">03</h2>
+                    <span>Scheduled examinations</span>
+                </div>
+
+                <div class="candidate-stat-card">
+                    <p>Completed Exams</p>
+                    <h2 id="completedCount">03</h2>
+                    <span>Successfully submitted</span>
+                </div>
+            </section>
+
+            <section class="candidate-section">
+                <div class="candidate-section-header">
+                    <div>
+                        <h2>Upcoming Examinations</h2>
+                        <p>Your assigned examination schedule</p>
+                    </div>
+                </div>
+
+                <div class="exam-list">
+
+                    <div class="candidate-exam-card" data-exam-id="ds">
+                        <div class="exam-info">
+                            <span class="exam-label">UPCOMING</span>
+                            <h3>Data Structures</h3>
+                            <p>Subject: Computer Science</p>
+                            <p>Date: 05 December 2026</p>
+                            <p>Duration: 120 Minutes</p>
+                        </div>
+                        <div class="exam-action">
+                            <span class="exam-status upcoming-status">Upcoming</span>
+                            <button class="exam-btn" data-start-exam>Start Exam</button>
+                        </div>
+                    </div>
+
+                    <div class="candidate-exam-card">
+                        <div class="exam-info">
+                            <span class="exam-label">UPCOMING</span>
+                            <h3>Database Management</h3>
+                            <p>Subject: Computer Science</p>
+                            <p>Date: 06 December 2026</p>
+                            <p>Duration: 90 Minutes</p>
+                        </div>
+                        <div class="exam-action">
+                            <span class="exam-status upcoming-status">Upcoming</span>
+                            <button class="exam-btn" data-start-exam>Start Exam</button>
+                        </div>
+                    </div>
+
+                    <div class="candidate-exam-card">
+                        <div class="exam-info">
+                            <span class="exam-label">COMPLETED</span>
+                            <h3>Operating Systems</h3>
+                            <p>Subject: Computer Science</p>
+                            <p>Date: 01 December 2026</p>
+                            <p>Duration: 120 Minutes</p>
+                        </div>
+                        <div class="exam-action">
+                            <span class="exam-status completed-status">Completed</span>
+                            <button class="exam-btn completed-btn" disabled>Submitted</button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </section>
+
+        <!-- MY EXAMINATIONS VIEW -->
+        <section class="candidate-view" id="examinationsView" hidden>
+            <section class="candidate-section">
+                <div class="candidate-section-header">
+                    <div>
+                        <h2>My Examinations</h2>
+                        <p>View and access your assigned examinations</p>
+                    </div>
+                </div>
+
+                <div class="exam-list">
+                    <div class="candidate-exam-card">
+                        <div class="exam-info">
+                            <span class="exam-label">UPCOMING</span>
+                            <h3>Data Structures</h3>
+                            <p>Subject: Computer Science</p>
+                            <p>Date: 05 December 2026</p>
+                            <p>Duration: 120 Minutes</p>
+                        </div>
+                        <div class="exam-action">
+                            <span class="exam-status upcoming-status">Upcoming</span>
+                            <button class="exam-btn" data-start-exam>Start Exam</button>
+                        </div>
+                    </div>
+
+                    <div class="candidate-exam-card">
+                        <div class="exam-info">
+                            <span class="exam-label">UPCOMING</span>
+                            <h3>Database Management</h3>
+                            <p>Subject: Computer Science</p>
+                            <p>Date: 06 December 2026</p>
+                            <p>Duration: 90 Minutes</p>
+                        </div>
+                        <div class="exam-action">
+                            <span class="exam-status upcoming-status">Upcoming</span>
+                            <button class="exam-btn" data-start-exam>Start Exam</button>
+                        </div>
+                    </div>
+
+                    <div class="candidate-exam-card">
+                        <div class="exam-info">
+                            <span class="exam-label">COMPLETED</span>
+                            <h3>Operating Systems</h3>
+                            <p>Subject: Computer Science</p>
+                            <p>Date: 01 December 2026</p>
+                            <p>Duration: 120 Minutes</p>
+                        </div>
+                        <div class="exam-action">
+                            <span class="exam-status completed-status">Completed</span>
+                            <button class="exam-btn completed-btn" disabled>Submitted</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- RESULTS VIEW -->
+        <section class="candidate-view" id="resultsView" hidden>
+            <section class="candidate-section">
+                <div class="candidate-section-header">
+                    <div>
+                        <h2>Examination Results</h2>
+                        <p>Your previously submitted examination results</p>
+                    </div>
+                </div>
+
+                <div class="results-table-wrapper">
+                    <table class="results-table">
+                        <thead>
+                            <tr>
+                                <th>Examination</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Result</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Operating Systems</td>
+                                <td>01 Dec 2026</td>
+                                <td><span class="exam-status completed-status">Completed</span></td>
+                                <td>Submitted</td>
+                            </tr>
+                            <tr>
+                                <td>Computer Networks</td>
+                                <td>28 Nov 2026</td>
+                                <td><span class="exam-status completed-status">Completed</span></td>
+                                <td>Submitted</td>
+                            </tr>
+                            <tr>
+                                <td>Java Programming</td>
+                                <td>25 Nov 2026</td>
+                                <td><span class="exam-status completed-status">Completed</span></td>
+                                <td>Submitted</td>
+                            </tr>
+                            <tr id="newResultRow" hidden>
+                                <td>Data Structures</td>
+                                <td>03 Dec 2026</td>
+                                <td><span class="exam-status completed-status">Completed</span></td>
+                                <td>Demo submission</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </section>
+
+    </main>
+</div>
+
+<script src="../../js/candidate.js"></script>
+</body>
+</html>

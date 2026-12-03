@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamGuard | Flag Review</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/proctor.css">
+</head>
+<body>
+
+    <div class="proctor-layout">
+
+        <aside class="proctor-sidebar">
+            <div class="proctor-brand">
+                <div class="brand-icon">E</div>
+                <h2>ExamGuard</h2>
+            </div>
+
+            <p class="menu-heading">PROCTOR MENU</p>
+            <a href="dashboard.html" class="proctor-menu">Dashboard</a>
+            <a href="flag-review.html" class="proctor-menu active">Flag Review</a>
+
+            <div class="proctor-logout">
+                <a href="../index.html" class="proctor-menu">Logout</a>
+            </div>
+        </aside>
+
+        <main class="proctor-main">
+
+            <header class="proctor-header">
+                <div>
+                    <h1>Flag Review</h1>
+                    <p>Review monitoring signals and record your observations.</p>
+                </div>
+            </header>
+
+            <section class="review-summary">
+
+                <div class="review-summary-card">
+                    <p>Total Flags</p>
+                    <h2 id="totalFlags">3</h2>
+                </div>
+
+                <div class="review-summary-card">
+                    <p>Pending</p>
+                    <h2 id="pendingFlags">2</h2>
+                </div>
+
+                <div class="review-summary-card">
+                    <p>Reviewed</p>
+                    <h2 id="reviewedFlags">1</h2>
+                </div>
+
+            </section>
+
+            <section class="proctor-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Monitoring Signals</h2>
+                        <p>Review each signal carefully before taking action.</p>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="proctor-table">
+                        <thead>
+                            <tr>
+                                <th>Candidate</th>
+                                <th>Signal</th>
+                                <th>Severity</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="flagTableBody">
+
+                            <tr data-flag-id="FLG-101">
+                                <td>Rahul Sharma</td>
+                                <td>Page Visibility Changed</td>
+                                <td><span class="alert-level medium-level">Medium</span></td>
+                                <td class="flag-status">Pending</td>
+                                <td>
+                                    <button class="review-btn"
+                                        data-flag-id="FLG-101">
+                                        Review
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr data-flag-id="FLG-102">
+                                <td>Aman Gupta</td>
+                                <td>Unexpected Page Element</td>
+                                <td><span class="alert-level high-level">High</span></td>
+                                <td class="flag-status">Pending</td>
+                                <td>
+                                    <button class="review-btn"
+                                        data-flag-id="FLG-102">
+                                        Review
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr data-flag-id="FLG-103">
+                                <td>Priya Verma</td>
+                                <td>Page Visibility Changed</td>
+                                <td><span class="alert-level low-level">Low</span></td>
+                                <td class="flag-status">Reviewed</td>
+                                <td>
+                                    <button class="review-btn" disabled>
+                                        Reviewed
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <section class="review-form-panel" id="reviewPanel" hidden>
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Review Signal</h2>
+                        <p id="selectedFlag">Selected Flag</p>
+                    </div>
+                </div>
+
+                <form id="reviewForm">
+
+                    <div class="review-field">
+                        <label for="reviewStatus">Review Decision</label>
+                        <select id="reviewStatus" required>
+                            <option value="">Select status</option>
+                            <option value="REVIEWED">Reviewed</option>
+                            <option value="NEEDS_FOLLOW_UP">Needs Follow-up</option>
+                        </select>
+                    </div>
+
+                    <div class="review-field">
+                        <label for="reviewNotes">Review Notes</label>
+                        <textarea id="reviewNotes"
+                            rows="4"
+                            placeholder="Enter your observations..."
+                            required></textarea>
+                    </div>
+
+                    <div class="review-actions">
+                        <button type="button" id="cancelReview"
+                            class="cancel-review-btn">
+                            Cancel
+                        </button>
+
+                        <button type="submit" class="save-review-btn">
+                            Save Review
+                        </button>
+                    </div>
+
+                    <p id="reviewMessage" class="review-message"></p>
+
+                </form>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="../../js/proctor.js"></script>
+</body>
+</html>
