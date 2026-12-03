@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamGuard | Admin Dashboard</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">E</div>
+            <h2>ExamGuard</h2>
+        </div>
+
+        <p class="menu-heading">MAIN MENU</p>
+
+        <a href="#dashboard" class="menu-item active" data-admin-view="dashboard">Dashboard</a>
+        <a href="create-exam.html" class="menu-item">Create Exam</a>
+        <a href="#examinations" class="menu-item" data-admin-view="examinations">Examinations</a>
+        <a href="#candidates" class="menu-item" data-admin-view="candidates">Candidates</a>
+        <a href="#proctors" class="menu-item" data-admin-view="proctors">Proctors</a>
+
+        <div class="sidebar-bottom">
+            <a href="../index.html" class="menu-item">Logout</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1 id="adminPageTitle">Admin Dashboard</h1>
+                <p id="adminPageSubtitle">Welcome back! Here's what's happening today.</p>
+            </div>
+
+            <div class="admin-profile">
+                <div class="profile-icon">A</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Admin</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD -->
+        <section class="admin-view" id="dashboardView">
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <p>Total Exams</p>
+                    <h2>24</h2>
+                    <span>Examinations created</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Total Candidates</p>
+                    <h2>560</h2>
+                    <span>Registered candidates</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Active Exams</p>
+                    <h2>08</h2>
+                    <span>Currently scheduled</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending Reviews</p>
+                    <h2>12</h2>
+                    <span>Signals to review</span>
+                </div>
+            </section>
+
+            <section class="content-card">
+                <div class="section-header">
+                    <div>
+                        <h2>Recent Examinations</h2>
+                        <p>Overview of recently created exams</p>
+                    </div>
+                    <a href="create-exam.html" class="primary-btn">+ Create Exam</a>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Exam Name</th>
+                                <th>Date</th>
+                                <th>Candidates</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Data Structures</td>
+                                <td>05 Dec 2026</td>
+                                <td>120</td>
+                                <td><span class="status upcoming">Upcoming</span></td>
+                            </tr>
+                            <tr>
+                                <td>Database Management</td>
+                                <td>06 Dec 2026</td>
+                                <td>95</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>Operating Systems</td>
+                                <td>01 Dec 2026</td>
+                                <td>110</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </section>
+
+        <!-- EXAMINATIONS -->
+        <section class="admin-view" id="examinationsView" hidden>
+            <section class="content-card">
+                <div class="section-header">
+                    <div>
+                        <h2>All Examinations</h2>
+                        <p>View all examinations created by the administrator</p>
+                    </div>
+                    <a href="create-exam.html" class="primary-btn">+ Create Exam</a>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Exam Name</th>
+                                <th>Subject</th>
+                                <th>Date</th>
+                                <th>Duration</th>
+                                <th>Candidates</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Data Structures</td>
+                                <td>Computer Science</td>
+                                <td>05 Dec 2026</td>
+                                <td>120 Min</td>
+                                <td>120</td>
+                                <td><span class="status upcoming">Upcoming</span></td>
+                            </tr>
+                            <tr>
+                                <td>Database Management</td>
+                                <td>Computer Science</td>
+                                <td>06 Dec 2026</td>
+                                <td>90 Min</td>
+                                <td>95</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>Operating Systems</td>
+                                <td>Computer Science</td>
+                                <td>01 Dec 2026</td>
+                                <td>120 Min</td>
+                                <td>110</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </section>
+
+        <!-- CANDIDATES -->
+        <section class="admin-view" id="candidatesView" hidden>
+            <section class="content-card">
+                <div class="section-header">
+                    <div>
+                        <h2>Registered Candidates</h2>
+                        <p>Overview of candidate accounts</p>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Candidate ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Examinations</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CAND001</td>
+                                <td>Rahul Sharma</td>
+                                <td>rahul@example.com</td>
+                                <td>3</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>CAND002</td>
+                                <td>Priya Singh</td>
+                                <td>priya@example.com</td>
+                                <td>2</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>CAND003</td>
+                                <td>Aman Verma</td>
+                                <td>aman@example.com</td>
+                                <td>4</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>CAND004</td>
+                                <td>Neha Gupta</td>
+                                <td>neha@example.com</td>
+                                <td>2</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </section>
+
+        <!-- PROCTORS -->
+        <section class="admin-view" id="proctorsView" hidden>
+            <section class="content-card">
+                <div class="section-header">
+                    <div>
+                        <h2>Proctor Management</h2>
+                        <p>Overview of examination proctors</p>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Proctor ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Assigned Exams</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>PROC001</td>
+                                <td>Rohit Mehra</td>
+                                <td>rohit@example.com</td>
+                                <td>Data Structures</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>PROC002</td>
+                                <td>Anjali Kapoor</td>
+                                <td>anjali@example.com</td>
+                                <td>Database Management</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>PROC003</td>
+                                <td>Vikas Yadav</td>
+                                <td>vikas@example.com</td>
+                                <td>Operating Systems</td>
+                                <td><span class="status completed">Available</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </section>
+
+    </main>
+</div>
+
+<script src="../../js/admin.js"></script>
+</body>
+</html>

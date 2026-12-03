@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamGuard | Online Examination</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/candidate.css">
+</head>
+<body>
+
+    <div class="exam-page">
+
+        <header class="exam-header">
+            <div class="brand">
+                <div class="brand-icon">E</div>
+                <h2>ExamGuard</h2>
+            </div>
+            <a href="dashboard.html" class="back-link">Back to Dashboard</a>
+        </header>
+
+        <main class="exam-container">
+
+            <section class="exam-heading">
+                <div>
+                    <span class="exam-label">ONLINE EXAMINATION</span>
+                    <h1>Data Structures</h1>
+                    <p>Computer Science | Total Marks: 30</p>
+                </div>
+                <div class="exam-duration">
+                    <span>Duration</span>
+                    <strong>60 Minutes</strong>
+                </div>
+            </section>
+
+            <!-- Instructions -->
+            <section class="exam-notice" id="examNotice">
+                <div class="notice-icon">!</div>
+                <h2>Before You Begin</h2>
+                <p>
+                    This examination uses first-party page integrity
+                    monitoring to identify events such as page visibility
+                    changes and unexpected elements within this exam page.
+                </p>
+
+                <ul>
+                    <li>Keep the examination page open during the exam.</li>
+                    <li>Read each question carefully before answering.</li>
+                    <li>Your answers will be submitted when you finish.</li>
+                    <li>Monitoring signals may be reviewed by an authorized proctor.</li>
+                </ul>
+
+                <p class="privacy-note">
+                    No camera, microphone, keystroke recording or private
+                    browsing data is collected by this demo.
+                </p>
+
+                <button type="button" class="exam-start-btn" id="startExam">
+                    I Understand — Start Exam
+                </button>
+            </section>
+
+            <!-- Exam Workspace -->
+            <section class="exam-workspace" id="examWorkspace" hidden>
+
+                <div class="exam-toolbar">
+                    <div>
+                        <strong>Data Structures</strong>
+                        <p>Answer all questions</p>
+                    </div>
+
+                    <div class="timer-box">
+                        <span>Time Remaining</span>
+                        <strong id="timer">60:00</strong>
+                    </div>
+                </div>
+
+                <form id="questionForm">
+
+                    <div class="question-card">
+                        <h3>Question 1</h3>
+                        <p>Which data structure follows the LIFO principle?</p>
+
+                        <label>
+                            <input type="radio" name="q1" value="Queue">
+                            Queue
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q1" value="Stack">
+                            Stack
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q1" value="Array">
+                            Array
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q1" value="Tree">
+                            Tree
+                        </label>
+                    </div>
+
+                    <div class="question-card">
+                        <h3>Question 2</h3>
+                        <p>What is the time complexity of binary search?</p>
+
+                        <label>
+                            <input type="radio" name="q2" value="O(n)">
+                            O(n)
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="O(log n)">
+                            O(log n)
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="O(n2)">
+                            O(n²)
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="O(1)">
+                            O(1)
+                        </label>
+                    </div>
+
+                    <div class="question-card">
+                        <h3>Question 3</h3>
+                        <p>Which data structure is used in BFS traversal?</p>
+
+                        <label>
+                            <input type="radio" name="q3" value="Stack">
+                            Stack
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="Queue">
+                            Queue
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="Heap">
+                            Heap
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="Array">
+                            Array
+                        </label>
+                    </div>
+
+                    <div class="submit-exam-area">
+                        <p id="answerCount">0 of 3 questions answered</p>
+                        <button type="submit" class="exam-submit-btn">
+                            Submit Examination
+                        </button>
+                    </div>
+
+                </form>
+            </section>
+
+            <!-- Submission Message -->
+            <section class="exam-result" id="examResult" hidden>
+                <div class="result-icon">✓</div>
+                <h2>Examination Submitted!</h2>
+                <p>Your demo examination has been submitted successfully.</p>
+                <a href="dashboard.html" class="exam-start-btn">
+                    Return to Dashboard
+                </a>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="../../js/candidate.js"></script>
+</body>
+</html>

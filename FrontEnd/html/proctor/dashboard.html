@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamGuard | Proctor Dashboard</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/proctor.css">
+</head>
+<body>
+
+    <div class="proctor-layout">
+
+        <aside class="proctor-sidebar">
+            <div class="proctor-brand">
+                <div class="brand-icon">E</div>
+                <h2>ExamGuard</h2>
+            </div>
+
+            <p class="menu-heading">PROCTOR MENU</p>
+            <a href="dashboard.html" class="proctor-menu active">Dashboard</a>
+            <a href="flag-review.html" class="proctor-menu">Flag Review</a>
+
+            <div class="proctor-logout">
+                <a href="../index.html" class="proctor-menu">Logout</a>
+            </div>
+        </aside>
+
+        <main class="proctor-main">
+
+            <header class="proctor-header">
+                <div>
+                    <h1>Proctor Dashboard</h1>
+                    <p>Monitor examination sessions and review signals.</p>
+                </div>
+
+                <div class="proctor-profile">
+                    <div class="profile-icon">P</div>
+                    <div>
+                        <strong>Proctor</strong>
+                        <small>Monitoring Staff</small>
+                    </div>
+                </div>
+            </header>
+
+            <section class="proctor-stats">
+
+                <div class="proctor-stat-card">
+                    <p>Active Sessions</p>
+                    <h2 id="activeSessions">24</h2>
+                    <span>Currently running</span>
+                </div>
+
+                <div class="proctor-stat-card">
+                    <p>Signals Received</p>
+                    <h2 id="totalSignals">38</h2>
+                    <span>Monitoring events</span>
+                </div>
+
+                <div class="proctor-stat-card">
+                    <p>Pending Reviews</p>
+                    <h2 id="pendingReviews">12</h2>
+                    <span>Require attention</span>
+                </div>
+
+            </section>
+
+            <section class="proctor-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Live Examination Sessions</h2>
+                        <p>Current candidate session overview</p>
+                    </div>
+
+                    <span class="live-indicator">
+                        <span class="live-dot"></span>
+                        Live Monitoring
+                    </span>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="proctor-table">
+                        <thead>
+                            <tr>
+                                <th>Candidate</th>
+                                <th>Exam</th>
+                                <th>Session ID</th>
+                                <th>Status</th>
+                                <th>Signals</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Rahul Sharma</td>
+                                <td>Data Structures</td>
+                                <td>SES-101</td>
+                                <td><span class="session-active">Active</span></td>
+                                <td>2</td>
+                            </tr>
+
+                            <tr>
+                                <td>Priya Verma</td>
+                                <td>Data Structures</td>
+                                <td>SES-102</td>
+                                <td><span class="session-active">Active</span></td>
+                                <td>1</td>
+                            </tr>
+
+                            <tr>
+                                <td>Aman Gupta</td>
+                                <td>Database Management</td>
+                                <td>SES-103</td>
+                                <td><span class="session-review">Review Needed</span></td>
+                                <td>5</td>
+                            </tr>
+
+                            <tr>
+                                <td>Neha Singh</td>
+                                <td>Database Management</td>
+                                <td>SES-104</td>
+                                <td><span class="session-active">Active</span></td>
+                                <td>0</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <section class="proctor-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Recent Monitoring Alerts</h2>
+                        <p>Signals received from examination sessions</p>
+                    </div>
+
+                    <a href="flag-review.html" class="view-all-btn">
+                        View All
+                    </a>
+                </div>
+
+                <div id="alertList" class="alert-list">
+
+                    <div class="alert-card warning-alert">
+                        <div>
+                            <strong>Page Visibility Changed</strong>
+                            <p>Candidate: Rahul Sharma | Session: SES-101</p>
+                            <small>Review cue — not proof of misconduct</small>
+                        </div>
+                        <span class="alert-level medium-level">Medium</span>
+                    </div>
+
+                    <div class="alert-card high-alert">
+                        <div>
+                            <strong>Unexpected Page Element</strong>
+                            <p>Candidate: Aman Gupta | Session: SES-103</p>
+                            <small>Review cue — not proof of misconduct</small>
+                        </div>
+                        <span class="alert-level high-level">High</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="../../js/proctor.js"></script>
+</body>
+</html>
